@@ -264,6 +264,8 @@ jobs:
       matrix:
         include: ${{ fromJSON(needs.plan.outputs.android) }}
     steps:
+      - name: Free disk space (the API 34 emulator needs 7.4 GB for its data)
+        run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/local/share/boost /opt/hostedtoolcache/CodeQL /usr/share/swift && df -h /
       - uses: actions/checkout@v4
         with: { persist-credentials: false }   # no token in .git/config: the agent reads text the app wrote
       - uses: actions/download-artifact@v4
