@@ -47,7 +47,7 @@ Web (the site in the phone's browser)
 - Write everything under `results/<persona>/`. Nothing else.
 
 ## What to do
-1. Sign in with your test account (e-mail + password). Go through any first-run screens.
+1. Sign in with your test account (e-mail + password): on the sign-in screen tap "Belépés jelszóval" (sign in with password) under the blue "Belépés" button, then type the e-mail and the password. Do not use the e-mail link: you cannot open a mailbox. Go through any first-run screens.
 2. Create a private group (the groups / "Csoportjaim" part of the app), named "Teszt <PERSONA>".
 3. In that group create a simple poll (two answers), title "Teszt kérdés <PERSONA>".
 4. Open the poll's comments (the speech-bubble button). The comments drawer opens at about
