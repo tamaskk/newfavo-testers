@@ -143,6 +143,8 @@ jobs:
       app_commit: ${{ steps.app_source.outputs.commit || github.sha }}
       apk_sha256: ${{ steps.built.outputs.apk_sha256 }}
     steps:
+      - name: Free disk space (Flutter + Android SDK + Gradle fill the runner)
+        run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/local/share/boost /opt/hostedtoolcache/CodeQL /usr/share/swift && df -h /
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         id: app_source
