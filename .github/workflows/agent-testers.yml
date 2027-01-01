@@ -173,6 +173,9 @@ jobs:
           ARTIFACT: ${{ inputs.apk_path }}
           FRAMEWORK: ${{ inputs.framework }}   # through env, like the others: ${{ }} in run: is shell
         run: bash scripts/build/android.sh "$APP_DIR" "$FRAMEWORK"
+      - name: TEMP build log tail (private repo, remove after debugging)
+        if: failure()
+        run: tail -80 results/build-android.log || true
       # Public: which source was built and the hash of the APK, nothing from inside it
       - name: What was built
         id: built
