@@ -46,6 +46,9 @@ the only "test accounts" below. If you are not sure that a person is one of them
   - Post ONLY inside a personal group you create yourself in this run. Never vote, comment,
     react, follow, boost, report or post in the public feed, on other people's polls, profiles,
     groups, communities or events. Reading them is fine.
+  - The one exception to "never follow": you may follow the other three test accounts. Find them
+    with the people search by their exact full name ("Teszt Anna", "Teszt Malik", "Teszt Noah",
+    "Teszt Clara") and check the name on the profile before you tap follow.
   - Invite and message ONLY the test accounts. Never send an invite to all friends or followers,
     never sync contacts, never share outside the app.
   - NEVER create a community, never join one or apply to one: every community is shown to all
@@ -66,7 +69,8 @@ the only "test accounts" below. If you are not sure that a person is one of them
    first-run screens, skipping what is optional.
 2. FEED (read only): scroll a few polls in "Neked", open Követés, the search and the side menu,
    open one poll's comments and close them. Do not vote.
-3. GROUP: switch to the private side. If an invite from a test account waits, accept it.
+3. GROUP: first follow the other test accounts (see Rules): only friends can be invited, and two
+   accounts that follow each other should count as friends. Then switch to the private side. If an invite from a test account waits, accept it.
    Create a personal group named "Teszt <PERSONA>" (if the app refuses because of a limit, note
    the exact message and use an existing group whose name starts with "Teszt"). Invite one other
    test account. Open the member list and the group settings.
